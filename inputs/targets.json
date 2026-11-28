@@ -6,7 +6,7 @@
       "reserve",
       "release",
       "confirm",
-      "yield",
+      "stop",
       "cmp",
       "report",
       "ret"
@@ -21,7 +21,7 @@
       "reserve",
       "release",
       "confirm",
-      "yield",
+      "stop",
       "cmp",
       "report",
       "ret"
@@ -45,19 +45,9 @@
   },
   "events": [
     [
-      "start"
-    ],
-    [
-      "empty",
-      "R"
-    ],
-    [
       "arrive",
       "v1",
       14
-    ],
-    [
-      "resume"
     ],
     [
       "arrive",
@@ -65,19 +55,39 @@
       16
     ],
     [
-      "resume"
+      "run",
+      "desktop",
+      "C1"
     ],
     [
-      "cancel"
+      "recover-receipt",
+      "desktop",
+      "C1"
     ],
     [
-      "lookup",
-      "R"
+      "run",
+      "portable",
+      "C1"
+    ],
+    [
+      "submit-receipt",
+      "portable",
+      "C1"
+    ],
+    [
+      "review",
+      "C1"
     ]
   ],
   "alternate": [
     [
-      "start"
+      "run",
+      "desktop",
+      "no-readings"
+    ],
+    [
+      "review",
+      "no-readings"
     ],
     [
       "arrive",
@@ -85,11 +95,18 @@
       18
     ],
     [
-      "look",
-      "R"
+      "run",
+      "portable",
+      "C2"
     ],
     [
-      "cancel"
+      "truncate-receipt",
+      "C2",
+      "after-reserve"
+    ],
+    [
+      "review",
+      "C2"
     ]
   ],
   "unitCosts": {
