@@ -1,0 +1,10 @@
+reading R once at gate
+repeat at most 3 {
+  reserve R as ticket
+  if absent(ticket) { yield await_R }
+  if value(ticket) < 16 { release ticket; continue }
+  confirm ticket
+  report pass
+  return
+}
+report needs_review

@@ -1,0 +1,101 @@
+{
+  "desktop": {
+    "instructions": [
+      "branch",
+      "loop",
+      "reserve",
+      "release",
+      "confirm",
+      "yield",
+      "cmp",
+      "report",
+      "ret"
+    ],
+    "bytes": 180,
+    "steps": 30
+  },
+  "portable": {
+    "instructions": [
+      "jump",
+      "branch",
+      "reserve",
+      "release",
+      "confirm",
+      "yield",
+      "cmp",
+      "report",
+      "ret"
+    ],
+    "bytes": 85,
+    "steps": 12
+  },
+  "compact": {
+    "instructions": [
+      "jump",
+      "branch",
+      "reserve",
+      "release",
+      "confirm",
+      "cmp",
+      "report",
+      "ret"
+    ],
+    "bytes": 55,
+    "steps": 5
+  },
+  "events": [
+    [
+      "start"
+    ],
+    [
+      "empty",
+      "R"
+    ],
+    [
+      "arrive",
+      "v1",
+      14
+    ],
+    [
+      "resume"
+    ],
+    [
+      "arrive",
+      "v2",
+      16
+    ],
+    [
+      "resume"
+    ],
+    [
+      "cancel"
+    ],
+    [
+      "lookup",
+      "R"
+    ]
+  ],
+  "alternate": [
+    [
+      "start"
+    ],
+    [
+      "arrive",
+      "v3",
+      18
+    ],
+    [
+      "look",
+      "R"
+    ],
+    [
+      "cancel"
+    ]
+  ],
+  "unitCosts": {
+    "reserve": 2,
+    "confirm": 2,
+    "release": 1,
+    "default": 1
+  }
+}
